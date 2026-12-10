@@ -10,20 +10,27 @@ project:
   github: https://github.com/impact-scholars/isp-2026-2027-the-decoders
   # Author fields: https://mystmd.org/guide/frontmatter#frontmatter-authors
   # authors:
-  #   - name:
-  #       given: Ada
-  #       family: Lovelace
-  #     orcid: 0000-0000-0000-0000
+     - name:
+         given: Elysa
+         family: Eliopulos
+       orcid: 0009-0002-3281-8934
+
+    - name:
+        given: Atika
+        family: Omerani
+      orcif: 0009-0002-9612-6697
+      
   #     affiliations:
-  #       - Your Institution
-  #     email: you@example.org
+  #       - York University
+  #     email: elysae@yorku.ca
   #     corresponding: true
   #     roles:
   #       - conceptualization
+  #       - investigation
   #       - writing - original draft
   # keywords:
-  #   - keyword one
-  #   - keyword two
+  #   - Surface electromyography (sEMG 
+  #   - Hand Pose Estimation
   # thumbnails/thumbnail.png is the picture on the journal's paper list; replace the grey one.
   bibliography:
     - bib.bib
